@@ -6,6 +6,7 @@ public class Program27{
         Scanner sc = new Scanner(System.in);
         System.out.println("enter the adjacent sides of rhombus :");
         float side = sc.nextFloat();
+
         double perimeter = 4 * side ;
         System.out.println("perimeter of rhombus is "+perimeter);
 
