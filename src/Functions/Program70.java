@@ -2,8 +2,9 @@
 
 import java.util.*;
 public class Program70 {
-    public static int sum(int a , int b){
+    public static void sum(int a , int b){
         System.out.println("sum is "+(a+b));
+
 
     }
     public static void main(String args[]) {
